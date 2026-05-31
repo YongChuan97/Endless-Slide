@@ -1,0 +1,6 @@
+{
+  "name": "Endless Slide",
+  "description": "A minimalist side-scrolling endless vertical platformer where timing is everything.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

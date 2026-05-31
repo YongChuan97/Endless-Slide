@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Platform Ground -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M 15,75 h 78 v 8 h -78 z" />
+    <!-- Square Player sliding -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M 25,57 h 22 v 18 h -22 z" />
+    <!-- Spike Triangle threat -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M 68,59 L 58,75 L 78,75 Z" />
+</vector>
